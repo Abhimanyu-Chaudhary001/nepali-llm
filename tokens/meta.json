@@ -1,0 +1,21 @@
+{
+  "tokenizer": "tokenizer/nepali_bpe_16000.model",
+  "vocab_size": 16000,
+  "dtype": "uint16",
+  "pad_id": 0,
+  "unk_id": 1,
+  "bos_id": 2,
+  "eos_id": 3,
+  "val": {
+    "rows": 31234,
+    "tokens": 2194288,
+    "chars": 9917908,
+    "chars_per_token": 4.585
+  },
+  "train": {
+    "rows": 6194577,
+    "tokens": 439165448,
+    "chars": 1985125989,
+    "chars_per_token": 4.585
+  }
+}
