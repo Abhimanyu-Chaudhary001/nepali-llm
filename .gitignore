@@ -1,0 +1,20 @@
+# Virtual environment
+nepali-llm/
+.venv/
+
+# Data (large; recreate with the steps in README.md)
+data/
+data_clean/
+tokens/*.bin
+dataset_infos.json
+
+# Temporary files
+.duckdb_tmp/
+.tmp/
+tokenizer/spm_sample.txt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Editor settings
+.vscode/
