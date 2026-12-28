@@ -13,9 +13,9 @@
     "chars_per_token": 4.585
   },
   "train": {
-    "rows": 6194577,
-    "tokens": 439165448,
-    "chars": 1985125989,
-    "chars_per_token": 4.585
+    "rows": 1237341,
+    "tokens": 87833098,
+    "chars": 396877705,
+    "chars_per_token": 4.519
   }
 }
